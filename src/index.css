@@ -1,0 +1,7 @@
+
+@import "tailwindcss";
+@theme{
+        --maincolor : #F5A720;
+    --textcolor:rgb(194, 194, 194);
+    --darkblue:#030B2A;
+}
