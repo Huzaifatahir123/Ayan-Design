@@ -8,6 +8,7 @@ const Service = () => {
     visible: {
       opacity: 1,
       y:0,
+
       transition: {
         duration:0.6,
         ease:circInOut,
@@ -20,7 +21,11 @@ const Service = () => {
   // Each nav item variant
   const navItem = {
     hidden: { opacity: 0, y: -50 },
-    visible: { opacity: 1, y: [-50,20,0], transition: {ease:easeInOut, duration: 0.8 } },
+    visible: { opacity: 1, y: [-50,20,0], 
+      transition: {ease:easeInOut, duration: 0.8 },
+ 
+      
+     },
   };
 
 
@@ -35,7 +40,7 @@ const Service = () => {
       variants={navContainer}
       initial = 'hidden'
       whileInView='visible'
-viewport={{once:true}}
+viewport={{once:true,amount:"all"}}
        className='flex justify-evenly items-center gap-4 flex-wrap sm:max:px-4 md:px-18 sm:px-12 lg:px-24 xl:40 py-20' >
             <motion.h1
             variants={navItem}
